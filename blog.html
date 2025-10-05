@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elevate Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+<style>
+    .svg-logo {
+      display: block;
+      margin: 0 auto 10px auto;
+      width: 44px;
+      height: 44px;
+    }
+    .bg-gradient {
+      background: linear-gradient(90deg, #6d9af6,#c2a0fd);
+    }
+  </style>
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">ElevateBlog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Posts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ <header class="py-5 bg-gradient">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold text-red mb-3">The Modern Web Blog</h1>
+    <p class="lead text-light mb-0">Latest stories, guides, and insights on web development and tech.</p>
+  </div>
+</header>
+
+  <main class="container py-4">
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm">
+        <img src="D:\ALL MY FILES\All My Projects\Elevate Labs\Blog\image 1.png" class="card-img-top" alt="Blog 1">
+        <div class="card-body">
+          <h5 class="card-title">JavaScript in 2025</h5>
+          <p class="card-text">Discover what's new and trending in JS, from frameworks to modern syntax updates for faster coding.</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#jsModal">Read More</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm">
+        <img src="D:\ALL MY FILES\All My Projects\Elevate Labs\Blog\image 2.png" class="card-img-top" alt="Blog 2">
+        <div class="card-body">
+          <h5 class="card-title">UI/UX: Beyond the Basics</h5>
+          <p class="card-text">How colors, spacing, and micro-interactions shape the experience of your app or website in surprising ways.</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#uxModal">Read More</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm">
+        <img src="D:\ALL MY FILES\All My Projects\Elevate Labs\Blog\image 3.png" class="card-img-top" alt="Blog 3">
+        <div class="card-body">
+          <h5 class="card-title">Understanding Cloud Deployment</h5>
+          <p class="card-text">Practical steps to deploy web projects anywhere with speed, efficiency, and zero-downtime updates.</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#cloudModal">Read More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="jsModal" tabindex="-1" aria-labelledby="jsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="jsModalLabel">JavaScript in 2025</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <h6>Frameworks & Evolution</h6>
+          <p>JavaScript in 2025 is more powerful, modular, and approachable than ever. New frameworks like Qwik and SolidJS compete with React/Vue, and serverless architecture brings ultra-fast edge deployments. Updates in ES11+ syntax let you write more concise, readable code, while features like native modules and optional chaining are now everywhere.</p>
+          <h6>Tooling</h6>
+          <p>Build tools like Vite, esbuild, and Turbopack make development nearly instant. Testing, CI, and type safety (TypeScript!) are default in almost every project. Best practices focus on security, accessibility, and performance from day one.</p>
+          <h6>Community & Careers</h6>
+          <p>Whether you build SPAs, PWAs or APIs, the JS ecosystem in 2025 offers more jobs, learning resources, and community support than ever before.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="uxModal" tabindex="-1" aria-labelledby="uxModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="uxModalLabel">UI/UX: Beyond the Basics</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <h6>Visual Design Trends</h6>
+          <p>Modern UI/UX goes way beyond color and typography — it’s about user flow, emotion, and clarity. Neumorphism, glassmorphism, bold gradients, and 3D graphics shape app style today. Accessibility and contrast are non-negotiable as more users rely on digital platforms.</p>
+          <h6>Micro-Interaction</h6>
+          <p>Subtle animations, gestures, and feedback make user experiences memorable. The best designers map flows to solve real user frustrations, not just decorate screens.</p>
+          <h6>Research & Testing</h6>
+          <p>Pro professionals validate every idea with user testing. Tools like Figma, Adobe XD, and UsabilityHub make feedback easy, fast, and actionable.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="cloudModal" tabindex="-1" aria-labelledby="cloudModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="cloudModalLabel">Understanding Cloud Deployment</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <h6>Deployment Basics</h6>
+          <p>Cloud deployment in 2025 is about flexibility and speed. You can host web projects on platforms like Vercel, Netlify, AWS, or Azure in minutes. CI/CD pipelines automate publishing and rollback for safer releases.</p>
+          <h6>Scalability & Reliability</h6>
+          <p>Autoscaling, global CDN, and monitoring tools let even small teams deliver secure, available products to millions. Zero-downtime deploys mean users never see an error screen.</p>
+          <h6>DevOps in the Cloud</h6>
+          <p>Infrastructure as code (IaC) and container orchestration (Docker, Kubernetes) are mainstream. Developers now work with cloud engineers to optimize cost, security, and productivity — not just code.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <footer class="py-4 bg-primary text-center text-white mt-5">
+    <div class="container">
+      <div class="mb-2">
+        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-twitter-x fs-4"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-github fs-4"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+      </div>
+      <small>© 2025 Elevate Blog. All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
